@@ -15,7 +15,7 @@ infrastructure.
 
                                                           $ sdk install activemq
 --------------------------------------------------------------------------------
-Ant (1.10.17)                                            https://ant.apache.org/
+Ant (1.10.18)                                            https://ant.apache.org/
 
 Apache Ant is a Java library and command-line tool that drives processes
 described in build files as targets and extension points. It is best known for
@@ -139,7 +139,7 @@ of contents.
 
                                                             $ sdk install gaiden
 --------------------------------------------------------------------------------
-Graal Cloud Native (5.2.6)                          https://www.graal.cloud/gcn/
+Graal Cloud Native (5.2.7)                          https://www.graal.cloud/gcn/
 
 Graal Cloud Native (GCN) is a curated set of Micronaut framework modules
 designed from the ground up to be compiled ahead-of-time with GraalVM Native
@@ -156,7 +156,7 @@ applications with the Groovy programming language. It is a fork of Grails 5.
 
                                                              $ sdk install grace
 --------------------------------------------------------------------------------
-Gradle (9.9.1)                                               https://gradle.org/
+Gradle (9.9.2)                                               https://gradle.org/
 
 A highly scalable build automation tool supporting Java, Kotlin, Scala, Android,
 Groovy, C++, and Swift with both Groovy and Kotlin DSL. Designed for
@@ -240,7 +240,7 @@ manifest, manifest entries, bytecode versions, declarative services, and more.
 
                                                             $ sdk install jarviz
 --------------------------------------------------------------------------------
-Java (25.0.5.0+8-tem)    https://projects.eclipse.org/projects/adoptium.temurin/
+Java (25.0.5.1+2-tem)    https://projects.eclipse.org/projects/adoptium.temurin/
 
 Java Platform, Standard Edition (Java SE) is a widely used platform for
 developing and deploying portable code for desktop and server environments. It
@@ -394,7 +394,7 @@ Machine and can also be compiled to JavaScript source code.
 
                                                             $ sdk install kotlin
 --------------------------------------------------------------------------------
-Kotlin Toolchain (0.13.0)                           https://kotlin-toolchain.org
+Kotlin Toolchain (0.14.1)                           https://kotlin-toolchain.org
 
 The Kotlin Toolchain is a unified entry point into Kotlin with a focus on user
 experience and IDE support. It includes build tooling functionality as one of
@@ -412,7 +412,7 @@ self-contained mini-applications with Kotlin.
 
                                                            $ sdk install kscript
 --------------------------------------------------------------------------------
-kUML (0.20.5)                                                   https://kuml.dev
+kUML (0.58.0)                                                   https://kuml.dev
 
 kUML is a Kotlin-native DSL for UML 2, SysML 2, and C4 architecture modelling
 that compiles type-safe Kotlin sources to SVG diagrams through a configurable
@@ -429,7 +429,7 @@ modules can be added or removed at runtime.
 
                                                             $ sdk install layrry
 --------------------------------------------------------------------------------
-Leiningen (2.12.0)                                        https://leiningen.org/
+Leiningen (2.13.1)                                        https://leiningen.org/
 
 Leiningen is the easiest way to use Clojure. With a focus on project automation
 and declarative configuration, it gets out of your way and lets you focus on
@@ -444,7 +444,7 @@ and applying database schema changes.
 
                                                          $ sdk install liquibase
 --------------------------------------------------------------------------------
-Maven (3.10.1)                                         https://maven.apache.org/
+Maven (3.10.2)                                         https://maven.apache.org/
 
 Apache Maven is a software project management and comprehension tool. Based on
 the concept of a project object model (POM), Maven can manage a project's build,
@@ -452,7 +452,7 @@ reporting and documentation from a central piece of information.
 
                                                              $ sdk install maven
 --------------------------------------------------------------------------------
-MCS (0.11.2)                                   https://github.com/mthmulders/mcs
+MCS (0.11.4)                                   https://github.com/mthmulders/mcs
 
 mcs searches the Maven Central Repository from the command line. It finds
 artifacts and generates the pom.xml snippet needed to use them directly in a
@@ -460,7 +460,7 @@ Maven project.
 
                                                                $ sdk install mcs
 --------------------------------------------------------------------------------
-Micronaut (5.2.6)                                          https://micronaut.io/
+Micronaut (5.2.7)                                          https://micronaut.io/
 
 Micronaut is an open source microservice framework for the JVM. It resolves
 dependency injection and configuration at compile time, giving fast startup and
@@ -492,7 +492,7 @@ this candidate provides the migrate command for managing database migrations.
 
                                                            $ sdk install mybatis
 --------------------------------------------------------------------------------
-Neo4j-Migrations (4.2.2)                https://neo4j.com/labs/neo4j-migrations/
+Neo4j-Migrations (4.3.1)                https://neo4j.com/labs/neo4j-migrations/
 
 Neo4j-Migrations is a database migration and refactoring tool that allows
 running Cypher scripts and programmatic refactorings in a controlled and
@@ -523,7 +523,7 @@ GraalVM, crafted from best-of-breed Java libraries and standards.
 
                                                            $ sdk install quarkus
 --------------------------------------------------------------------------------
-sbt (2.1.0)                                           https://www.scala-sbt.org/
+sbt (2.1.1)                                           https://www.scala-sbt.org/
 
 SBT is an open source build tool for Scala and Java projects. It compiles Scala
 natively, describes builds in a Scala DSL, manages dependencies through Ivy, and
@@ -546,7 +546,7 @@ you compile, run, test, and package your Scala code, and more.
 
                                                           $ sdk install scalacli
 --------------------------------------------------------------------------------
-SchemaCrawler (18.0.2)                             https://www.schemacrawler.com
+SchemaCrawler (18.0.3)                             https://www.schemacrawler.com
 
 SchemaCrawler is a free database schema discovery and comprehension tool. It
 searches schema objects using regular expressions, outputs schema and data in a

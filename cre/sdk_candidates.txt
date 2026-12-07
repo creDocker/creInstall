@@ -181,7 +181,7 @@ runtime and compile-time meta-programming and asynchronous programming.
 
                                                             $ sdk install grails
 --------------------------------------------------------------------------------
-Groovy (6.0.0)                                          https://groovy-lang.org/
+Groovy (6.0.1)                                          https://groovy-lang.org/
 
 Groovy is a powerful, optionally typed and dynamic language for the Java
 platform, with static-typing and static compilation capabilities. It integrates
@@ -233,6 +233,14 @@ without a running container.
 
                                                             $ sdk install http4k
 --------------------------------------------------------------------------------
+Jar-Cart (Coming soon!)           https://github.com/Sudhanshu-Ambastha/jar-cart
+
+Jar-Cart is a cross-platform CLI tool written in Go that fetches, caches and
+runs Java artifacts. It uses a content-addressable cache with hard links,
+isolated JDK runtimes and multi-module workspaces.
+
+                                                           $ sdk install jarcart
+--------------------------------------------------------------------------------
 Jarviz (0.3.0)                                 https://github.com/kordamp/jarviz
 
 Jarviz is a JAR analyzer tool. You can obtain metadata from a JAR such as its
@@ -256,14 +264,14 @@ and designers.
 
                                                              $ sdk install jbake
 --------------------------------------------------------------------------------
-JBang (0.143.0)                            https://github.com/maxandersen/jbang/
+JBang (0.144.0)                            https://github.com/maxandersen/jbang/
 
 JBang makes it easy to use Java for scripting. It lets you use a single file for
 code and dependency management and allows you to run it directly.
 
                                                              $ sdk install jbang
 --------------------------------------------------------------------------------
-JeKa (0.11.73)                                                  https://jeka.dev
+JeKa (0.11.76)                                                  https://jeka.dev
 
 JeKa is a modern build tool for Java, designed to simplify and streamline your
 development experience. It reshapes Java application building for a generation
@@ -271,7 +279,7 @@ of developers seeking lightweight, accessible, yet powerful solutions.
 
                                                               $ sdk install jeka
 --------------------------------------------------------------------------------
-Jenesis (0.18.2)                                           https://jenesis.build
+Jenesis (0.19.0)                                           https://jenesis.build
 
 A Java-native, Java-module-focused build tool. Builds are incremental and
 cache-friendly, configured in plain Java.
@@ -329,7 +337,7 @@ static program analysis.
 
                                                              $ sdk install joern
 --------------------------------------------------------------------------------
-JPX (0.18.2)                                               https://jenesis.build
+JPX (0.19.0)                                               https://jenesis.build
 
 A Java-native, Java-module-focused application runner. Name a module (or Maven
 coordinate) and it fetches, caches and runs the implied application.
@@ -387,7 +395,7 @@ The CLI provides commands to help setup and manage your project.
 
                                                             $ sdk install kobweb
 --------------------------------------------------------------------------------
-Kotlin (2.4.21)                                          https://kotlinlang.org/
+Kotlin (2.5.0)                                           https://kotlinlang.org/
 
 Kotlin is a statically-typed programming language that runs on the Java Virtual
 Machine and can also be compiled to JavaScript source code.
@@ -492,7 +500,7 @@ this candidate provides the migrate command for managing database migrations.
 
                                                            $ sdk install mybatis
 --------------------------------------------------------------------------------
-Neo4j-Migrations (4.3.1)                https://neo4j.com/labs/neo4j-migrations/
+Neo4j-Migrations (4.4.0)                https://neo4j.com/labs/neo4j-migrations/
 
 Neo4j-Migrations is a database migration and refactoring tool that allows
 running Cypher scripts and programmatic refactorings in a controlled and
@@ -516,7 +524,7 @@ file.
 
                                                         $ sdk install pomchecker
 --------------------------------------------------------------------------------
-Quarkus CLI (3.40.1.1)                                        https://quarkus.io
+Quarkus CLI (3.40.2)                                          https://quarkus.io
 
 Quarkus is a Kubernetes Native Java framework tailored for OpenJDK HotSpot and
 GraalVM, crafted from best-of-breed Java libraries and standards.

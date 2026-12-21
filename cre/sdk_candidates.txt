@@ -62,7 +62,7 @@ logging and recovery.
 
                                                              $ sdk install bpipe
 --------------------------------------------------------------------------------
-BTrace (2.2.6)                                https://github.com/btraceio/btrace
+BTrace (3.0.0)                                https://github.com/btraceio/btrace
 
 BTrace is a safe, dynamic tracing tool for the Java platform. BTrace can be used
 to dynamically trace a running Java program (similar to DTrace for OpenSolaris
@@ -139,7 +139,7 @@ of contents.
 
                                                             $ sdk install gaiden
 --------------------------------------------------------------------------------
-Graal Cloud Native (5.2.9)                          https://www.graal.cloud/gcn/
+Graal Cloud Native (5.2.10)                         https://www.graal.cloud/gcn/
 
 Graal Cloud Native (GCN) is a curated set of Micronaut framework modules
 designed from the ground up to be compiled ahead-of-time with GraalVM Native
@@ -172,7 +172,7 @@ such as Java Flight Recorder.
 
                                                     $ sdk install gradleprofiler
 --------------------------------------------------------------------------------
-Grails (8.0.1)                                               https://grails.org/
+Grails (8.1.1)                                               https://grails.org/
 
 Grails is a web framework for the Java platform built on
 convention-over-configuration, sensible defaults and opinionated APIs. It
@@ -271,7 +271,7 @@ code and dependency management and allows you to run it directly.
 
                                                              $ sdk install jbang
 --------------------------------------------------------------------------------
-JeKa (0.11.81)                                                  https://jeka.dev
+JeKa (0.12.0)                                                   https://jeka.dev
 
 JeKa is a modern build tool for Java, designed to simplify and streamline your
 development experience. It reshapes Java application building for a generation
@@ -302,7 +302,7 @@ Memory API.
 
                                                           $ sdk install jextract
 --------------------------------------------------------------------------------
-Jikkou (1.1.0)                                            https://www.jikkou.io/
+Jikkou (1.1.1)                                            https://www.jikkou.io/
 
 Jikkou is a command-line client for efficient management, automation and
 provisioning of resources for Kafka, Schema Registry, etc. Inspired by kubectl
@@ -380,7 +380,7 @@ connectors, delete them, restart them, etc.
 
                                                              $ sdk install kcctl
 --------------------------------------------------------------------------------
-ki (0.5.2)                    https://github.com/Kotlin/kotlin-interactive-shell
+ki (0.6.1)                    https://github.com/Kotlin/kotlin-interactive-shell
 
 An extensible implementation of the Kotlin REPL with a rich set of features
 including autocomplete, syntax highlighting, type inference and maven
@@ -420,7 +420,7 @@ self-contained mini-applications with Kotlin.
 
                                                            $ sdk install kscript
 --------------------------------------------------------------------------------
-kUML (0.59.0)                                                   https://kuml.dev
+kUML (0.60.0)                                                   https://kuml.dev
 
 kUML is a Kotlin-native DSL for UML 2, SysML 2, and C4 architecture modelling
 that compiles type-safe Kotlin sources to SVG diagrams through a configurable
@@ -460,7 +460,7 @@ reporting and documentation from a central piece of information.
 
                                                              $ sdk install maven
 --------------------------------------------------------------------------------
-MCS (0.11.4)                                   https://github.com/mthmulders/mcs
+MCS (0.11.5)                                   https://github.com/mthmulders/mcs
 
 mcs searches the Maven Central Repository from the command line. It finds
 artifacts and generates the pom.xml snippet needed to use them directly in a
@@ -524,14 +524,14 @@ file.
 
                                                         $ sdk install pomchecker
 --------------------------------------------------------------------------------
-Quarkus CLI (4.0.2)                                           https://quarkus.io
+Quarkus CLI (4.0.2.1)                                         https://quarkus.io
 
 Quarkus is a Kubernetes Native Java framework tailored for OpenJDK HotSpot and
 GraalVM, crafted from best-of-breed Java libraries and standards.
 
                                                            $ sdk install quarkus
 --------------------------------------------------------------------------------
-sbt (2.1.3)                                           https://www.scala-sbt.org/
+sbt (2.1.4)                                           https://www.scala-sbt.org/
 
 SBT is an open source build tool for Scala and Java projects. It compiles Scala
 natively, describes builds in a Scala DSL, manages dependencies through Ivy, and
@@ -547,14 +547,14 @@ compiles to Java bytecode and interoperates directly with Java libraries.
 
                                                              $ sdk install scala
 --------------------------------------------------------------------------------
-Scala CLI (1.19.0)                               https://scala-cli.virtuslab.org
+Scala CLI (1.20.0)                               https://scala-cli.virtuslab.org
 
 Scala CLI is a command-line tool to interact with the Scala language. It lets
 you compile, run, test, and package your Scala code, and more.
 
                                                           $ sdk install scalacli
 --------------------------------------------------------------------------------
-SchemaCrawler (18.0.5)                             https://www.schemacrawler.com
+SchemaCrawler (18.1.0)                             https://www.schemacrawler.com
 
 SchemaCrawler is a free database schema discovery and comprehension tool. It
 searches schema objects using regular expressions, outputs schema and data in a
@@ -578,7 +578,7 @@ fault-tolerance.
 
                                                              $ sdk install spark
 --------------------------------------------------------------------------------
-Spring Boot (4.1.0)                      https://spring.io/projects/spring-boot/
+Spring Boot (4.2.1)                      https://spring.io/projects/spring-boot/
 
 Spring Boot takes an opinionated view of building production-ready Spring
 applications. It favors convention over configuration and is designed to get you
@@ -593,7 +593,7 @@ servers through SSH.
 
                                                            $ sdk install sshoogr
 --------------------------------------------------------------------------------
-Taxi (1.71.1)                                               https://taxilang.org
+Taxi (1.75.1)                                               https://taxilang.org
 
 Taxi is a language for documenting data - such as data models - and the
 contracts of APIs. It describes data semantically, allowing powerful tooling to
@@ -615,7 +615,7 @@ MQTT and COAP. It provides a command line client tool for IoT development.
 
                                                            $ sdk install toolkit
 --------------------------------------------------------------------------------
-TornadoVM (8.3.0-jdk21-opencl)                        https://www.tornadovm.org/
+TornadoVM (8.3.1-jdk21-opencl)                        https://www.tornadovm.org/
 
 TornadoVM is a plug-in to OpenJDK and GraalVM that allows Java programmers to
 automatically run on heterogeneous hardware (GPUs, FPGAs, multi-core CPUs).

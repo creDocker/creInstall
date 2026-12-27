@@ -1,17 +1,17 @@
-creBuild 	 2026.10
+creBuild 	 2026.12
  creUbuntu 	 24.04.5 LTS
   UbuntuName 	 noble
   OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
   msmtp version 1.8.24
-  Java 	 openjdk version "21.0.12.1" 2026-08-18
+  Java 	 openjdk version "21.0.13.1" 2026-11-17
   Python3 	 Python 3.12.3
    uv 	 
    uv2 	 
-   numpy 	 2.5.4
-   pandas 	 3.0.6
+   numpy 	 2.5.5
+   pandas 	 3.1.2
    Flask 	 
  creNode 	 16
-  ldd 	 ldd (Ubuntu GLIBC 2.39-0ubuntu8.9) 2.39
+  ldd 	 ldd (Ubuntu GLIBC 2.39-0ubuntu8.14) 2.39
   node 	 v16.20.2
   npm 	 8.19.4
-  sdk 	 5.23.2
+  sdk 	   5.24.1

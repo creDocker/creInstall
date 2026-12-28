@@ -181,7 +181,7 @@ runtime and compile-time meta-programming and asynchronous programming.
 
                                                             $ sdk install grails
 --------------------------------------------------------------------------------
-Groovy (6.0.1)                                          https://groovy-lang.org/
+Groovy (6.0.2)                                          https://groovy-lang.org/
 
 Groovy is a powerful, optionally typed and dynamic language for the Java
 platform, with static-typing and static compilation capabilities. It integrates
@@ -271,7 +271,7 @@ code and dependency management and allows you to run it directly.
 
                                                              $ sdk install jbang
 --------------------------------------------------------------------------------
-JeKa (0.12.0)                                                   https://jeka.dev
+JeKa (0.12.4)                                                   https://jeka.dev
 
 JeKa is a modern build tool for Java, designed to simplify and streamline your
 development experience. It reshapes Java application building for a generation
@@ -554,7 +554,7 @@ you compile, run, test, and package your Scala code, and more.
 
                                                           $ sdk install scalacli
 --------------------------------------------------------------------------------
-SchemaCrawler (18.1.0)                             https://www.schemacrawler.com
+SchemaCrawler (18.1.1)                             https://www.schemacrawler.com
 
 SchemaCrawler is a free database schema discovery and comprehension tool. It
 searches schema objects using regular expressions, outputs schema and data in a
